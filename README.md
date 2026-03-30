@@ -2,7 +2,7 @@
 
 ### Full-Stack Software Engineer | BSc Computer Science Graduate
 
-I am a London-based software engineer with a 2:1 BSc (Hons) in Computer Science from the University of Westminster. I specialize in building efficient, scalable applications and robust back-end architectures, with a keen interest in leveraging my technical capabilities within the financial sector.
+I am a London-based software engineer with a 2:1 BSc (Hons) in Computer Science from the University of Westminster. I specialize in building efficient, scalable applications and robust back-end architectures, with a keen interest in leveraging my technical capabilities within the Tech sector.
 
 ---
 
