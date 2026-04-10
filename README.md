@@ -31,7 +31,7 @@ I am a London-based software engineer with a 2:1 BSc (Hons) in Computer Science 
 
 ### [TaskFlow AI](https://github.com/ADHAN-Z/EmailAssistant)
 An AI-powered email management application built to process large volumes of data securely.
-*   Processed 1000+ emails with 90% extraction accuracy using OpenAI GPT-4 and LangChain.
+*   Processed 10+ emails with 90% extraction accuracy using OpenAI GPT-4 and LangChain.
 *   Integrated the Gmail API via OAuth 2.0 and utilized Redis caching to manage rate limiting and support real-time synchronization.
 *   **Tech:** TypeScript, Next.js, PostgreSQL, OpenAI API, Redis, Docker.
 
